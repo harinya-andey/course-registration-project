@@ -1,0 +1,9 @@
+<h2>Course Registration</h2>
+
+<form method="POST">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Register</button>
+</form>
+
+<a href="/display/">View Registrations</a>
